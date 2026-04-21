@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bio Plastika Innovation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:100px 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.2rem;
+    opacity:0.95;
+    max-width:800px;
+    line-height:1.6;
+}
+
+/* BOTÓN */
+.hero-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 35px;
+    background:white;
+    color:#1e3c72;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#e0e0e0;
+    transform:scale(1.05);
+}
+
+/* IMAGEN */
+.hero-img{
+    width:90%;
+    max-width:850px;
+    margin-top:40px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* SECCIONES */
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2rem;
+    color:#1e3c72;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2a5298;
+}
+
+.price-box{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    text-align:center;
+}
+
+footer{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bio Plastika Innovation</h1>
+    <p><strong>Innovación sustentable para un mejor futuro.</strong></p>
+    <p>Transformando residuos orgánicos en soluciones ecológicas.</p>
+
+    <a href="#problema" class="hero-btn">Descubrir más</a>
+
+    <img class="hero-img"
+         src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+         alt="Naturaleza y sustentabilidad">
+</header>
+
+<section id="problema">
+    <h2 class="section-title">Problema Actual</h2>
+    <div class="card">
+        <p>
+            Actualmente muchas industrias utilizan plásticos y materiales contaminantes que generan grandes daños al medio ambiente. 
+            La producción excesiva en fábricas provoca emisiones de dióxido de carbono, contaminación del suelo, del agua y de la atmósfera. 
+            Además, la explotación excesiva de recursos naturales destruye ecosistemas y afecta tanto a los animales como a las comunidades humanas.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Nuestra Solución</h2>
+    <div class="card">
+        <p>
+            Bio Plastika Innovation propone la creación de productos ecológicos elaborados con materia orgánica y materiales biodegradables 
+            que puedan sustituir al plástico tradicional. Nuestro objetivo es reducir la contaminación ambiental mediante soluciones sustentables, 
+            económicas e innovadoras que cuiden el planeta sin afectar la calidad del producto.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Público Objetivo</h2>
+    <div class="card">
+        <p>
+            Nuestro proyecto está dirigido a empresas, escuelas, familias y consumidores responsables que buscan alternativas ecológicas 
+            para reducir el uso de plásticos contaminantes. También está enfocado en personas interesadas en apoyar productos sustentables 
+            que contribuyan al cuidado del medio ambiente.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Misión</h2>
+    <div class="card">
+        <p>
+            Desarrollar productos biodegradables e innovadores que ayuden a disminuir la contaminación ambiental, promoviendo el uso responsable 
+            de los recursos naturales y ofreciendo soluciones sustentables que beneficien tanto a las personas como al planeta.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Visión</h2>
+    <div class="card">
+        <p>
+            Ser una empresa líder en innovación ecológica reconocida a nivel nacional e internacional por la creación de productos sustentables 
+            que transformen la manera en que las personas consumen y protegen el medio ambiente.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Ventajas Competitivas</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>Sustentabilidad</h3>
+            <p>Productos hechos con materia orgánica y biodegradables que no dañan el ambiente.</p>
+        </div>
+
+        <div class="card">
+            <h3>Calidad</h3>
+            <p>Garantizamos resistencia, funcionalidad y excelente atención al cliente.</p>
+        </div>
+
+        <div class="card">
+            <h3>Innovación</h3>
+            <p>Ofrecemos una alternativa moderna y ecológica frente a los plásticos tradicionales.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Modelo de Negocio</h2>
+    <div class="grid">
+
+        <div class="price-box">
+            <h3>Venta Directa</h3>
+            <p>
+                Comercialización de productos biodegradables directamente a consumidores, escuelas y empresas.
+            </p>
+        </div>
+
+        <div class="price-box">
+            <h3>Distribución Empresarial</h3>
+            <p>
+                Alianzas con negocios y organizaciones que deseen implementar productos ecológicos en sus procesos.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Impacto Social</h2>
+    <div class="card">
+        <p>
+            Bio Plastika Innovation busca generar conciencia sobre el cuidado del medio ambiente y reducir la contaminación causada por plásticos 
+            convencionales. Nuestro proyecto promueve una cultura de consumo responsable, apoyo a productores locales y protección de los recursos 
+            naturales para las futuras generaciones.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Bio Plastika Innovation | Proyecto Escolar</p>
+</footer>
+
+</body>
+</html>
